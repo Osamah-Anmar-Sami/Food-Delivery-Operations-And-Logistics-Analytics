@@ -2,7 +2,7 @@
 
 An interactive **Looker Studio** dashboard analyzing **50,000 food delivery orders** to uncover customer demand patterns, restaurant preparation bottlenecks, and last-mile delivery performance.
 
-🔗 **[View Live Interactive Dashboard](https://datastudio.google.com/s/rHCiztSoOlw)** | 📄 **[Download Full PDF Report](./End-to-End_Food_Delivery_Operations_&_Performance_Report.pdf)**
+🔗 **[Download The Dataset](https://www.kaggle.com/datasets/dharmendrapandit12/food-delivery-time-prediction-dataset)** |🔗 **[View Live Interactive Dashboard](https://datastudio.google.com/s/rHCiztSoOlw)** | 📄 **[Download Full PDF Report](./End-to-End_Food_Delivery_Operations_&_Performance_Report.pdf)**
 
 ---
 
